@@ -1,0 +1,24 @@
+# Файл з задачами (не зберігаємо особисті дані)
+tasks.json
+
+# Python
+pycache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Віртуальне середовище
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
